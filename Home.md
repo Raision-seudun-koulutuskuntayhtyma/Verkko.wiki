@@ -43,5 +43,15 @@ Esim. halutaan muodostaa yhteys tietokantapalvelimeen `sql1.starasoft.intra`:
 6. Työasema lähettää viestin tähän osoitteeseen, jonka lähverkon kytkin välittää oikeaan kaapeliin.
 
 
+### Oktetit ja maskit
+
+Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern). Kyseessä on binaarimuotoinen esitys, mutta koska luvuista tulee pitkiä, käytetään lyhyempiä muotoja eli kymmenjärjestelmän (desimaali) tai 16-järejestelmän lukuja (heksadesimaali)
+
+| Binääri| Heksadesimaali | Desimaali|
+| ---|---|
+11111111 | FF | 255
+00000000 | 00 | 0
+
+
 
 
