@@ -19,3 +19,8 @@ Aseuksissa voi olla myös runsaasti muita koneen toimintaan vaikuttavia asetuksi
 Käynnistyessään työasema lähettää kaikille lähiverkon koneille osoitetun **DHCP Discovery**-viestin. Jos verkosta löytyy DHCP-palvelin, se vastaa viestiin **DHCP offer** -viestillä, jossa se tarjoaa koneelle IP-asetuksia. Viestin saatuaan työasema lähettää **DHCP Request** -viestin, jolla se tilaa tarjotut asetukset. Lopullisesti asetukset ovat käytettävissä, kun DHCP-palvelin vahvistaa ne **DHCP Acknowledgement** -viestillä.
 
 Työasema saa asetukset käyttöönsä vain määräajaksi (lease time) joka vaihtelee tyypillisesti puolesta tunnista useisiin vuorokausiin. Kun puolet määräajasta on kulunut, työasema yrittää uusia saamansa asetukset lähettämällä DHCP Request -viestin. Jos palvein vastaa siihen DHCP Acknowledgement -viestillä asetusten käyttöä voidaan jatkaa. Jos palvelimen astuksia on muutettu, se vastaa **DHCP Not Acknowledged** -viestillä. Silloin vanhojen astusten käyttöä ei voi enää jatkaa ja asetusten haku alkaa alusta. Näin tehdään myös jos palvelimelta ei saada mitään viestiä.
+
+## DNS-palvelu
+Jokainen organisaatio vastaa omien palvelimiensa nimipalveluista. Yleisin nimipalvelu on Domain Name Service. Nimipalvelussa käyttäjä tietää palvelimen nimen ja kysyy sitä vastaavaa IP-osoitetta palvelimelta. Jos kysely koskee jonkin toisen organisaation laitetta, kysely välitetään eteenpäin, esim. oman operaattorin nimipalvelimelle (Forwarder DNS), joka taas lähettää sen tarvittaessa eteenpäin.
+
+![DNSPuu](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/eab55424-af48-4025-a704-952c87c01ca1)
