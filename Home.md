@@ -98,7 +98,7 @@ C | 192.0.0.0 - 223.255.255.255 | 254
 
 D | 224.0.0.0 - 239.255.255.255 | Ryhmäosoitteet (multicast) 
 
-E | 239.0.0.0 - 254.255.255.255 | Kokeilut ja protokollakehitys 
+E | 240.0.0.0 - 254.255.255.255 | Kokeilut ja protokollakehitys 
 
  
 
