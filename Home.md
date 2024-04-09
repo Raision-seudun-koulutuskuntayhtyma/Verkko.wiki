@@ -1,6 +1,7 @@
 # TCP/IP-verkon periaate
 
-![A253Verkko drawio](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/3fcfa42e-d5b9-4725-9266-345b3687b5c7)
+
+![A253Verkko drawio](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/47f85371-afa6-4e30-bff9-c954eba256db)
 
 Kuvassa on kuvattu  koulun verkon ydinpalvelut yhden luokassa olevan koneen kannalta. Kone on Windows 11 -käyttöjärjestelmää käyttävä työasema. Kaaviossa on koneen TCP/IP-asetusten ikkuna ja siihen liittyvät palvelimet, joiden IP-osoitteet on saatu DHCP-palvelimelta.
 
