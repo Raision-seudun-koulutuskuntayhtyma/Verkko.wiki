@@ -98,3 +98,12 @@ TCP/IP-verkossa työasema muodostaa yhteyden palvelimeen IP-osoitteen ja palveli
 ![Socket](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/27b01361-dea6-47ec-a146-9f56698d89d6)
 
 Kun työasema haluaa muodostaa yhteyden palvelimeen sen pitää tietää etukäteen, mitä porttia palvelin sovellus käyttää (kuuntelee, listen) ja selvittää DNS-palvelimen kautta palvelimen IP-osoite. IP-osoite ja porttinumero yhdessä käytettävän kuljetustason protokollan kanssa muodostavat ns. socketin. Microsoft SQL Server:n tapauksessa kuljetustason protokollana on TCP (Transmission Control Protocol) ja porttinumerona oletuksena 1433. Yhteyden muodostuksen yhteydessä työasema kertoo oman sockettinsa tietot: IP-osoitteen ja porttinumeron. Työaseman porttinumerot ovat dynaamisia. Porttinumeroksi ilmoitetaan jokin käyttämätön portti (>1024). Tästä palvelin tietää mihin IP-osoitteeseen ja TCP-porttiin vastaukset pitää lähettää.
+
+#NAPT-palvelu
+Pienyrityksellä ja kotikäyttäjällä on yleensä vain yksi julkinen IP-osoite reitittimen internet-liitynnässä (WAN interface) ja tietokoneet käyttävät yksityisiä IP-osoitteita. Liikenteen mahdollistamiseksi yksityinen IP-osoite pitää muuttaa julkiseksi ja internetistä tulevien paluupakettien osalta julkinen osoite takaisin yksityiseksi. Seuraava taulukko havainnollistaa asiaa. Luokan 253 opettajan kone muodostaa yhteyden Rasekon web-palvelimeen:
+
+| Alkuperäinen lähettäjä | Alkuperäinen vastaanottaja | Muunnettu lähettäjä | Kommentti |
+|---|---|---|---|
+192.168.253.50:23482 | 135.181.140.230:447 | 62.183.143.129:50001 | Opettajan kone muodostaa yhteyden
+192.168.253.62:14654 | 135.181.140.230:447 | 62.183.143.129:50002 | Opiskelijan kone muodostaa yhteyden samaan palvelimeen
+192.168.253.62:14655 | 13.33.243.70:447 | 62.183.143.129:50003 | Opiskelijan kone muodostaa yhteyden Iltalheden web-palvelimeen 
