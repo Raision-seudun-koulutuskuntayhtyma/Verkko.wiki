@@ -39,4 +39,6 @@ Verkkokeskeisten (Network Centric) sovellusten suunnitteluun ja ohjelmointiin li
 
 ![Kapselointi](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/6f08027e-7621-4dd1-ad70-f310fe148f66)
 
-Sovellus haluaa lähettää dataa. Kuljetuskerroksen protokolla lisää dataan omat tietovirran pilkkomiseen ja tiedon perillemenon varmistamiseen liittyvät tiedot. Verrkkokerroksen protokolla lisää tarvittavat loogiset (IP) osoitteet ja muut verkkojen välisen tietoliikenteen edellyttämät tiedot. Lähiverkkoliikennettä varten verkkokortti lisää tähän tarvittavat fyysiset (MAC) osoitteet ja muut lähiverkon kannalta olennaiset tiedot.
+Sovellus haluaa lähettää dataa. Kuljetuskerroksen protokolla lisää dataan omat tietovirran pilkkomiseen ja tiedon perillemenon varmistamiseen liittyvät tiedot. Verkkokerroksen protokolla lisää tarvittavat loogiset (IP) osoitteet ja muut verkkojen välisen tietoliikenteen edellyttämät tiedot. Lähiverkkoliikennettä varten verkkokortti lisää tähän tarvittavat fyysiset (MAC) osoitteet ja muut lähiverkon kannalta olennaiset tiedot.
+
+Kunkin kerroksen lisäämiä tietoja kutsutaan otsakkeiksi (header). Yleisterminä puhutaan yleisesti paketeista (packet) tai käytetään lyhennettä **PDU** (Protocol Data Unit). TCP/IP-maalimassa Ethernet-verkkokortin pakettia kutsutaan kehykseksi (frame), IP-pakettia IP-tietosähkeeksi (IP datagram). TCP-pakettia kutsutaan segmentiksi (segment) ja UDP-pakettia UDP-tietosähkeeksi (UDP datagram).
