@@ -45,8 +45,16 @@ Kunkin kerroksen lisäämiä tietoja kutsutaan otsakkeiksi (header). Yleistermin
 
 Kun data tulee vastaanottavalle laitteelle, verkkokortti lukee Ethernet-kehyksen tiedot ja poistaa siihen liittyvät otsakkeet. Verkkokerroksen ohjelmisto lukee IP-otsakkeet ja poistaa ne. TCP- tai UDP-ohjelmisto lukee ja poistaa kuljetuskerroksen otsakkeet. Varsinainen sovellus käsittelee jäljelle jääneen datan.
 
-## Ethernet kehys
+## Ethernet-kehys
+
+![Ethernet](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/7506b04e-1257-470c-a06a-fdaa5979932b)
+
+Ethernet-kehys alkaa ns. tahdistukuviolla, jonka tarkoituksena on kertoa, että kysessä on kokonaisen kehyksen alku, eikä esim. viallinen kehys. Siinä on vuorotellen 1- ja 0-bittejä tietty määrä. Seuraava tieto on vastaanottavan koneen fyysinen osoite. Ethernetissä tämä MAC-osoite on 48 bittiä pitkä. 24 ensimmäistä bittiä on valmistajatunnus ja loput verkkokortin 24 bittiä sarjanumero. Esitystapana heksadesimaalinumerot. DSAP ja SSAP ovat numerokoodeja, jotka kertovat mitä verkkokerroksen protokollaa Ethernet-kehys kuljettaa. Nykyisin se on lähes poikkeuksetta IP-protokolla. Nykyaikana DSAP ja SSAP sisältävät saman numeron.
 
 ## IP-datagrammi
+
+![IP-paketti](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/a6fee19f-12f5-41b6-bed7-9d81df128585)
+
+IP-tietosähkeessä tärkeimpinä tietoina ovat vastaanottajan ja lähettäjän loogiset (IP) osoitteet. Internetin luonteesta johtuen paketit voivat saapua perille eri järjestyksessä kuin ne on lähetetty. Tästä syystä paketit on numeroitu, jolloin ne voidaan järestää oikeaan järjestykseen vastaanottopäässä. Pitkissä datasiirroissa saatetaan joutua pilkkomaan dataa pienempiin yksiköihin matkan varrella. Reitittimet huolehtivat tästä. Lippujen avulla ilmoitetaan pilkkomisesta ja lähettäjä voi myös kieltää sen lippujen avulla. **TTL** (Time To Live) määrittelee kuinka monen reitittimen yli paketti saa kulkea. Tämä mekanismi estää virheellisen osoitteen omaavien pakettien loputtoman kiertämisen internetin reitittimien välillä. Windows-koneissa oletus on 128. 
 
 ## TCP-segmentti
