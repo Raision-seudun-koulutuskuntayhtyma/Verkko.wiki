@@ -110,7 +110,13 @@ Yhdistetyn verkon ensimmäinen käyttökelpoinen osoite on `192.168.0.1` ja se o
  
 > :warning: Jotkin järjestelmät eivät osaa käyttää C-luokan alkuperäisiä broadcast-osoitteita. Esim. `192.168.0.255` on täysin laillinen osoite, mutta vanhoissa Window-koneissa saa virheilmoituksen, jos koneelle antaa tämän osoitteen.
 
+Yhdistämiskelpoisten verkkojen määrittäminen pitää aina aloittaa ensimmäisestä verkosta, jotta tiedetään mitkä verkot ovat keskenään yhdistettävissä. Seuraavassa kaaviossa on C-luokan intranet-sarjojen yhdistämissuunnitelma:
+
+![Yhdistäminen](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/e71b1567-3d32-4b32-aabc-a3d9918b3db4)
+
 ### Julkiset ja yksityiset osoitteet
+
+
 Julkisilla IP-osoitteilla voi käyttää suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelättiin loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaan voi reksiteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet-osoitteet ilmenevät seuraavasta taulukosta:
 
 | Luokka | Osoite-alueet |
