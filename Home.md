@@ -94,6 +94,14 @@ Luokallisten osoitteiden ongelmana on joko liian suuri tai liian pieni konemää
 
 IP-osoite tarvitaan myös pelkälle verkolle ilman koneita. Se osoite, jossa koneosassa on pelkästään 0-bittejä on verkon osoite. Lisäksi tarvitaan yhteinen osoite verkon kaikille koneille. Sitä kutsutaan livitysosoitteeksi (broadcast). Osoite, jossa kaikki konebitit ovat 1-bittejä, on verkon levitysosoite. Esim. luokan verkossa `192.168.253.0` on verkon osoite. `192.168.253.255` osoitteeseen lähetetty viesti menee verkon kaikille koneille. Tarkkaan ottaen tämä on ns. suunnattu levitysviesti (direct broadcast). Yleislevitysviesti käytää osoitteena `255.255.255.255`-osoitetta. Kun kone etsii DHCP-palvelinta se käyttää tätä osoitetta, koska sillä ei ole vielä mitään tietoja verkosta, jossa se on. 
 
+Useimmissa tapauksissa ja varsinkin yksityisiä osoitteita käytettäessä maskit tehdään kokonaisista okteteista tyyliin `/8`, `/16` tai `/24`. Julkisia osoitteita  käytettäessä ei ole varaa tuhlata, siksi maskit voivat olla muunkin mittaisia. 
+
+Esim. pienin mahdollinen verkko sisältää kaksi konetta tai laitetta, verkon osoitteen ja broadcast-osoitteen. Tällainen verkko muodostetaan yrityksen tai kodin reittimen ja operaattorin reitittimen välille:
+
+![KotiverkonPerusrakenne](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkko/assets/24242044/61478b30-4673-425b-9d52-dea26a4215f5)
+
+Kuvan linkkiverkko yhdistää kodin tai pienyrityksen verkon operaattorin verkkoon. Verkon osoite on `83.124.66.4`, ensimmäisen koneen (operaattorin reitittimen liitynnän) osoite `83.124.66.5` ja oman reitittimen WAN-liitynnän (Wide Area Network -> internet) IP-osoite `83.124.66.6`. Linkkiverkon broadcast-osoite on `83.124.66.7`. Linkkiverkon laitteiden käyttämä maski on `30`, joka olisi desimaalimuodossa `255.255.255.252`.
+
 ### Julkiset ja yksityiset osoitteet
 Julkisilla IP-osoitteilla voi käyttää suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelättiin loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaan voi reksiteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet-osoitteet ilmenevät seuraavasta taulukosta:
 
